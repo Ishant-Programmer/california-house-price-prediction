@@ -228,9 +228,14 @@ python train.py
 
 This will:
 
-- Train the Random Forest model
-- Save the trained model
-- Save the preprocessing pipeline
+This will:
+
+- Train the Random Forest Regression model
+- Evaluate it using 10-fold Cross Validation
+- Save the trained model (`housing_price_model.pkl`)
+- Save the preprocessing pipeline (`preprocessor.pkl`)
+
+The model files are generated automatically inside the `models/` directory after training.
 
 ---
 
