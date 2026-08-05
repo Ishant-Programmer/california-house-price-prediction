@@ -35,7 +35,7 @@ california-house-price-prediction
 │   └── input.csv
 │
 ├── models
-│   ├── (generated after running train.py)
+│   └── (generated after running train.py)
 │   
 │
 ├── notebooks
