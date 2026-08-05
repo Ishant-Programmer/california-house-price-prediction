@@ -1,6 +1,9 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import os
+import subprocess
+import sys
 
 st.set_page_config(
     page_title="California House Price Prediction",
@@ -10,6 +13,14 @@ st.set_page_config(
 
 st.title("🏠 California House Price Prediction")
 st.write("Enter the details of a house/block below to predict its median house value.")
+
+# Train the model automatically if it doesn't exist
+if (
+    not os.path.exists("models/preprocessor.pkl")
+    or not os.path.exists("models/housing_price_model.pkl")
+):
+    with st.spinner("Training model for first deployment... Please wait."):
+        subprocess.run([sys.executable, "train.py"], check=True)
 
 # Load the saved preprocessing pipeline
 preprocessor=joblib.load("models/preprocessor.pkl")
