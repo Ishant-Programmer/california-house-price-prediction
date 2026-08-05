@@ -35,8 +35,8 @@ california-house-price-prediction
 │   └── input.csv
 │
 ├── models
-│   ├── housing_price_model.pkl
-│   └── preprocessor.pkl
+│   ├── (generated after running train.py)
+│   
 │
 ├── notebooks
 │   └── 01_housing_price_prediction.ipynb
