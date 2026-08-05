@@ -4,6 +4,13 @@ A complete end-to-end Machine Learning project that predicts the median house va
 
 The project demonstrates the complete ML workflow—from exploratory data analysis and preprocessing to model training, evaluation, model persistence, and deployment through an interactive Streamlit web application.
 
+
+### 🚀 Live Demo
+
+**Try the application here:** 
+
+https://california-house-price-prediction-ishant.streamlit.app/
+
 **Tech Stack:** Python • Pandas • NumPy • Scikit-learn • Streamlit • Joblib • Matplotlib • Seaborn
 
 ---
